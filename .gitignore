@@ -1,0 +1,11 @@
+*.DAT
+*.dat
+*.wav
+*.xma
+*.bank
+*.exe
+*.xex
+*.log
+__pycache__/
+game/
+one-shot-game/
