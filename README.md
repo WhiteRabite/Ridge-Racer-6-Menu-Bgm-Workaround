@@ -1,6 +1,7 @@
 # RR6 Recomp — MenuBgmFix
 
 MuteWorx | v0.0.2-preview | Windows
+<img width="4096" height="2160" alt="image" src="https://github.com/user-attachments/assets/37a7ab8f-b8be-4913-abcc-4abfe2b5d24b" />
 
 Community experiment to restore full-length Find Your Way in World Xplorer. The original local fix was reported working by its developer; this portable source release has not been tested in-game. Not affiliated with Namco or the recomp project.
 
